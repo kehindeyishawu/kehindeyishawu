@@ -1,3 +1,8 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/developer-dark.webp">
+  <img src="assets/developer-light.webp" alt="Illustration of Kehinde, a developer in a blazer, typing on a laptop in front of a blue shape with circuit lines." width="260" align="right">
+</picture>
+
 # Kehinde Yishawu
 
 **Full-stack web developer in Lagos, Nigeria.** I've spent 5+ years building web applications for nonprofits, educational institutions and startups, with a focus on making them accessible and easy to use. These days I'm going deeper into the infrastructure side: Docker, CI/CD and AWS.
