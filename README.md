@@ -1,13 +1,38 @@
-👋 Hi, I’m Kehinde Yishawu, a Web developer with a strong 
-👀 Some of my skillset include: Nodejs(Javascript), Expressjs, Frontend (HTML & CSS), Bootstrap e.t.c
-- 🌱 I’m open to collaboration on open source projects across numerous field.
-- 💞️ I make use of the Linux Operating System alot. I am actually a great fan of Linux and Open source softwares
+# Kehinde Yishawu
 
-- 📫 You can reach out to me via 
-Email: fkennyf@gmail.com,
-LinkedIn: https://www.linkedin.com/in/kehinde-yishawu/
+**Full-stack web developer in Lagos, Nigeria.** I've spent 5+ years building web applications for nonprofits, educational institutions and startups, with a focus on making them accessible and easy to use. These days I'm going deeper into the infrastructure side: Docker, CI/CD and AWS.
 
-<!---
-kehindeyishawu/kehindeyishawu is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+[Portfolio](https://kehinde.yishawu.workers.dev) · [LinkedIn](https://www.linkedin.com/in/kehinde-yishawu)
+
+## Currently building
+
+**[a11y-audit](https://github.com/kehindeyishawu/a11y-audit)**: an accessibility audit dashboard. Submit a web page, and a background worker scans it with axe-core in a real headless browser, stores the results in PostgreSQL, and tracks how the score changes over time. Built to be safe for public use (SSRF protection, rate limits, private results), with CI on every pull request. *In progress: deployment to AWS next.*
+
+```mermaid
+flowchart LR
+  you([Visitor]) --> web["Next.js dashboard"]
+  web --> db[("PostgreSQL")]
+  web -- "wake up" --> worker["Worker<br/>Playwright + axe-core"]
+  worker --> db
+  worker -- "scan, behind an SSRF guard" --> site([Any public web page])
+```
+
+## Selected work
+
+- **Fnmilove Academy:** a 12-page full-stack site with authentication, a payment portal and a database-backed CMS for blog posts, courses and job listings.
+- **Potters Transformation Christian Centre:** Paystack payments for 700+ worshippers, and 60+ sermons published.
+- **Institute of African and Diaspora Studies (University of Lagos):** a full website overhaul, 75+ pages redone, about a 10% SEO improvement.
+- **Millennium Fellowship (SDG 4):** a learning platform used by 600+ students during COVID-19.
+- **Anvaya Feats (Cleveland, Ohio):** web accessibility guides for building inclusive websites.
+
+More, with case studies, on my [portfolio](https://kehinde.yishawu.workers.dev).
+
+## Tools I use
+
+[![TypeScript, JavaScript, Next.js, React, Node.js, Express, Tailwind CSS, PostgreSQL, MongoDB, Prisma, Python, Docker, GitHub Actions, AWS, Cloudflare, Linux](https://skillicons.dev/icons?i=ts,js,nextjs,react,nodejs,express,tailwind,postgres,mongodb,prisma,python,docker,githubactions,aws,cloudflare,linux&perline=8)](https://skillicons.dev)
+
+Also: Drizzle, Playwright, Vitest and Jest, REST and GraphQL APIs, WordPress and Shopify, SEO.
+
+## Interests
+
+Web accessibility, open-source software, Linux, cloud infrastructure, and IoT hardware projects.
