@@ -25,7 +25,6 @@ flowchart LR
 ## Selected work
 
 - **Fnmilove Academy:** a 12-page full-stack site with authentication, a payment portal and a database-backed CMS for blog posts, courses and job listings.
-- **Potters Transformation Christian Centre:** Paystack payments for 700+ worshippers, and 60+ sermons published.
 - **Institute of African and Diaspora Studies (University of Lagos):** a full website overhaul, 75+ pages redone, about a 10% SEO improvement.
 - **Millennium Fellowship (SDG 4):** a learning platform used by 600+ students during COVID-19.
 - **Anvaya Feats (Cleveland, Ohio):** web accessibility guides for building inclusive websites.
