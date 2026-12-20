@@ -24,6 +24,7 @@ flowchart LR
 
 ## Selected work
 
+- **[Antibiotic resistance in Nigeria](https://github.com/kehindeyishawu/amr-nigeria):** a reproducible analysis of 60,000+ laboratory test results in Python and SQL, presented as an accessible React Router website. [Live site](https://amr.yishawu.workers.dev)
 - **Fnmilove Academy:** a 12-page full-stack site with authentication, a payment portal and a database-backed CMS for blog posts, courses and job listings.
 - **Institute of African and Diaspora Studies (University of Lagos):** a full website overhaul, 75+ pages redone, about a 10% SEO improvement.
 - **Millennium Fellowship (SDG 4):** a learning platform used by 600+ students during COVID-19.
