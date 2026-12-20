@@ -26,7 +26,7 @@ flowchart LR
 
 - **[Antibiotic resistance in Nigeria](https://github.com/kehindeyishawu/amr-nigeria):** a reproducible analysis of 60,000+ laboratory test results in Python and SQL, presented as an accessible React Router website. [Live site](https://amr.yishawu.workers.dev)
 - **Fnmilove Academy:** a 12-page full-stack site with authentication, a payment portal and a database-backed CMS for blog posts, courses and job listings.
-- **Institute of African and Diaspora Studies (University of Lagos):** a full website overhaul, 75+ pages redone, about a 10% SEO improvement.
+- **Institute of African and Diaspora Studies (University of Lagos):** a full website overhaul, 75+ pages redone.
 - **Millennium Fellowship (SDG 4):** a learning platform used by 600+ students during COVID-19.
 - **Anvaya Feats (Cleveland, Ohio):** web accessibility guides for building inclusive websites.
 
@@ -36,7 +36,7 @@ More, with case studies, on my [portfolio](https://kehinde.yishawu.workers.dev).
 
 [![TypeScript, JavaScript, Next.js, React, Node.js, Express, Tailwind CSS, PostgreSQL, MongoDB, Prisma, Python, Docker, GitHub Actions, AWS, Cloudflare, Linux](https://skillicons.dev/icons?i=ts,js,nextjs,react,nodejs,express,tailwind,postgres,mongodb,prisma,python,docker,githubactions,aws,cloudflare,linux&perline=8)](https://skillicons.dev)
 
-Also: Drizzle, Playwright, Vitest and Jest, REST and GraphQL APIs, WordPress and Shopify, SEO.
+Also: Drizzle, Playwright, Vitest and Jest, REST and GraphQL APIs, WordPress, SEO.
 
 ## Interests
 
