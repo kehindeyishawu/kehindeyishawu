@@ -28,7 +28,7 @@ flowchart LR
 - **Fnmilove Academy:** a 12-page full-stack site with authentication, a payment portal and a database-backed CMS for blog posts, courses and job listings.
 - **Institute of African and Diaspora Studies (University of Lagos):** a full website overhaul, 75+ pages redone.
 - **Millennium Fellowship (SDG 4):** a learning platform used by 600+ students during COVID-19.
-- **Anvaya Feats (Cleveland, Ohio):** web accessibility guides for building inclusive websites.
+- **Anvaya Feats (Cleveland, Ohio):** an instructional guide on building accessible websites.
 
 More, with case studies, on my [portfolio](https://kehinde.yishawu.workers.dev).
 
